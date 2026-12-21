@@ -13,7 +13,7 @@ draft: false
 written: october 2026 - present
 project: may 2026 - present
 status: ongoing
-thumbnail: /assets/entries/ttgf-mac-engine/chip-3d-render.png
+thumbnail: /assets/entries/ttgf-mac-engine/chip.png
 ---
 
 > [!NOTE]
@@ -296,18 +296,40 @@ Maybe not the best visualisation, but I think it'll do.
 
 What you're looking at is the GF26a shuttle, with my design occupying a tiny fraction of it. The one right next to it might look very similar, but it's actually a different shuttle, GF26b.
 
-Then, about a week later, something else happened:
-
-<img src="../../assets/entries/ttgf-mac-engine/fork.png" width="60%" style="border-radius: 16px;" />
-
-At first I thought nothing of it, then I opened his profile:
-
-<img src="../../assets/entries/ttgf-mac-engine/profile.png" width="60%" style="border-radius: 16px;" />
-
-My initial reaction was "wtf?", but I quickly realised what was going on.
-
-My repository had been forked into the `wafer-space-bench` organisation as part of [wafer.space-bench](https://github.com/wafer-space/wafer.space-bench), a project benchmarking GF180 process options against open designs from wafer.space, Google GF180MCU, and Tiny Tapeout shuttles.
-
-So, nothing particularly special about my design. Still, seeing something I made become part of a benchmarking set felt pretty good, and I couldn't help but feel a little proud.
-
 In any case, I'm still waiting for the actual silicon to arrive, so I guess I'll see you then.
+
+## See you in December.
+
+Hello!
+
+It's been a while.
+
+Earlier today, I went out to watch Avengers: Doomsday with some friends. Nothing special, but when I came home, there was a package waiting for me. I was a little confused, because I hadn't really ordered anything recently. So I opened it, and to my amazement, this is what I saw:
+
+<img src="../../assets/entries/ttgf-mac-engine/package.png" width="40%" style="border-radius: 16px;" />
+
+Honestly, I'd almost forgotten about it. Sometime in November I was worried that it hadn't arrived yet, but frankly, with everything going on, it just slipped my mind. So, this was a great surprise!
+
+Once unboxed, this is what I got:
+
+<img src="../../assets/entries/ttgf-mac-engine/board.png" width="40%" style="border-radius: 16px;" />
+
+This is the demo board, basically just a board with inputs and outputs for testing the chip. But if you look in the centre, that's the crown jewel on display:
+
+<img src="../../assets/entries/ttgf-mac-engine/chip.png" width="40%" style="border-radius: 16px;" />
+
+Seeing it up close, knowing that I made part of it, was certainly a moment of satisfaction. Having it in the palm of my hand, knowing everything that's behind it, feels absolutely awesome.
+
+Logically, the next step was to show everyone. And, in this moment of victory, everyone else thought it was incredibly cool too.
+
+Here, this is where I'm at:
+
+<img src="../../assets/entries/ttgf-mac-engine/chip-location-real.png" width="40%" style="border-radius: 16px;" />
+
+That little speck of dust is me. The whole thing is smaller than my fingernail, so I'd imagine my chip is genuinely only slightly larger than a grain of sand.
+
+So what now?
+
+I got this question a lot. I suppose what's left is to verify that it works. After that, I'm not sure; it'll probably just gather dust on display somewhere. That's a bit sad, but I really do cherish this achievement. As with many challenges, to me, this may just be the trophy at the end of the road.
+
+For now though, I don't have the cables to test it, nor do I have the time, since I'm flying out on holiday tomorrow (finally). So, I guess I'll see you once I get back.
