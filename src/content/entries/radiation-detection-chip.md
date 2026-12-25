@@ -10,13 +10,16 @@ tags:
   - radiation
   - systemverilog
 draft: false
-written: september 2026 - present
-project: november 2026 - present
-status: ongoing
+written: september - december 2026
+project: november - december 2026
+status: abandoned
+thumbnail: /assets/entries/radiation-detection-chip/accurate-asic.png
 ---
 
 > [!IMPORTANT]
-> Hey! If you want to skip the papyrus of backstory and get straight into the nitty gritty, click [here](#the-success-criteria). However, please note that the project is still ongoing, so there is no ending yet.
+> Hey! I left this project pretty early in the process, so most of this is just a huge papyrus of backstory. I actually started doing stuff [here](#the-success-criteria), not that the backstory isn't important to me.
+>
+> Also, the thumbnail is NOT my work. This is CERN's ACCURATE chip, which is basically what this project was gonna be. I just thought it looked cool, and I needed a thumbnail for the entry.
 
 ## A Peculiar Job Posting
 
@@ -739,4 +742,26 @@ CERN didn't publish the details of the real chip, so the spec rests on the assum
 Two rules apply once the spec is frozen:
 
 - **The baseline must pass; the stretch is only measured.** The fault-injection limit is a pass criterion at the baseline level. At the stretch level I report the result without requiring a pass.
-- **The limit is recomputed once.** Row 17 is replaced by the synthesised flip-flop count and the limit is recalculated from the same formula, before any injection results exist. No other row changes after the freeze. No other row changes after the freeze. The area budget is not in this table; it is set once, when the RTL is complete.
+- **The limit is recomputed once.** Row 17 is replaced by the synthesised flip-flop count and the limit is recalculated from the same formula, before any injection results exist. No other row changes after the freeze. The area budget is not in this table; it is set once, when the RTL is complete.
+
+## A New Year
+
+Hello! It's been a month or so since I last worked on this. I've already written the whole spec and done the RTL, with passing sims.
+
+Here's the thing though, I'm now on holiday, and as with every year I've had some time to think about all that has happened. I've lacked motivation to work on this project, and I think the reason is that the question that originally drove me to do this project feels irrelevant to me now. I have enough evidence now to give a reasonably confident answer to said question. Obviously I can't be certain, but I don't need to be.
+
+I'm working on other things now, namely a game I'm making with friends. I need to allocate my time better, not everything is worth pursuing, and while I would genuinely enjoy working on this project, it's not near the top of the list.
+
+There is no inherent virtue in spending tens or even hundreds of additional hours satisfying an obligation that exists only because an earlier version of yourself created it. There is virtue in perseverance, but also in discernment.
+
+I think many projects that I've done in the past were driven at least partly by me trying to measure myself. Instead, I'd rather focus my next year on work that I intrinsically enjoy.
+
+I think the game project is a perfect example of that.
+
+The past month or two have been super packed and stressful for me, and I'm only seeing that now that I'm on holiday. As I grow in my career and different kinds of priorities take over, I imagine I will be writing here less, and honestly, I think it should be that way.
+
+To be frank, the moment I got rejected was a turning point for me. It happened right in the middle of the year. I'd spent the first half doing what I do best, but that moment is something I'll probably carry for the rest of my life. It validated my potential, but also showed me part of my concrete limits. I value both. Since then I've been exploring many future paths, and still am. More importantly, the rejection made me realize the privileged position I'm in, and what I'd rather do with it instead of what I should do with it.
+
+I have many more thoughts on the subject, but at least for now, I'd rather keep them to myself.
+
+In any case, thank you for reading, and see you in the new year!
